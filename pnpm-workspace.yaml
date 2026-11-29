@@ -4,3 +4,5 @@ allowBuilds:
 overrides:
   'minimatch@>=7 <11.0.1': '>=11.0.1'
   'katex@<0.18.2': '^0.18.2'
+  # GHSA-3g3m-2fjr-6pw4 (CWE-400): glob 13.0.7 has no fix on 13.x; patched in >=14.0.2.
+  'html-validate>glob': '^14.0.2'
